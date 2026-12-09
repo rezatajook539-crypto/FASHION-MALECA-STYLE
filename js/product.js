@@ -5,7 +5,7 @@ window.PRODUCTS = {
   'red-street': {
     name: 'Red-street',
     price: 312,
-    images: ['../pic/red c/reder.png'],
+    images: ['../pic/red c/reder.webp'],
     description: 'A bold red street-style look with clean lines. SAMPLE TEXT: replace with your own description.',
     details: [['Material', 'SAMPLE: wool blend'], ['Fit', 'SAMPLE: relaxed'], ['Care', 'SAMPLE: dry clean only']],
     set: ['SAMPLE: Red jacket', 'SAMPLE: Matching trousers'],
@@ -21,7 +21,7 @@ window.PRODUCTS = {
   'coat-skirt': {
     name: 'Coat and skirt',
     price: 278,
-    images: ['../pic/girl c/strange.png'],
+    images: ['../pic/girl c/strange.webp'],
     description: 'SAMPLE TEXT: a coat and skirt set with a strange, elegant mood.',
     details: [['Material', 'SAMPLE: cotton and wool'], ['Fit', 'SAMPLE: regular'], ['Care', 'SAMPLE: hand wash']],
     set: ['SAMPLE: Long coat', 'SAMPLE: Pleated skirt'],
@@ -53,7 +53,7 @@ window.PRODUCTS = {
   'red-coat-40d': {
     name: 'Red coat 40D',
     price: 304,
-    images: ['../pic/40s c/red.png'],
+    images: ['../pic/40s c/red.webp'],
     description: 'SAMPLE TEXT: a red coat inspired by 1940s tailoring.',
     details: [['Material', 'SAMPLE: heavy wool'], ['Fit', 'SAMPLE: structured'], ['Care', 'SAMPLE: dry clean only']],
     set: ['SAMPLE: Red coat', 'SAMPLE: Belt'],
@@ -152,7 +152,7 @@ window.PRODUCTS = {
       '../pic/diana c/prencess diana.webp',   // عکس 1
       '../pic/diana c/prencess diana2.webp',  // عکس 2
       '../pic/diana c/prencess diana3.webp',  // عکس 3
-      '../pic/diana c/diana4.png',            // عکس 4
+      '../pic/diana c/diana4.webp',            // عکس 4
     ],
     description: 'SAMPLE TEXT: A collection of originality and ambition.',
     details: [['Material', 'SAMPLE'], ['Fit', 'SAMPLE'], ['Care', 'SAMPLE']],
