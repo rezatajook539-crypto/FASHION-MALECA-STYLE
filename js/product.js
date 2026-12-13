@@ -5,7 +5,7 @@ window.PRODUCTS = {
   'red-street': {
     name: 'Red-street',
     price: 312,
-    images: ['../pic/red c/reder.webp'],
+    images: ['../pic/red-c/reder.webp'],
     description: 'A bold red street-style look with clean lines. SAMPLE TEXT: replace with your own description.',
     details: [['Material', 'SAMPLE: wool blend'], ['Fit', 'SAMPLE: relaxed'], ['Care', 'SAMPLE: dry clean only']],
     set: ['SAMPLE: Red jacket', 'SAMPLE: Matching trousers'],
@@ -21,7 +21,7 @@ window.PRODUCTS = {
   'coat-skirt': {
     name: 'Coat and skirt',
     price: 278,
-    images: ['../pic/girl c/strange.webp'],
+    images: ['../pic/girl-c/strange.webp'],
     description: 'SAMPLE TEXT: a coat and skirt set with a strange, elegant mood.',
     details: [['Material', 'SAMPLE: cotton and wool'], ['Fit', 'SAMPLE: regular'], ['Care', 'SAMPLE: hand wash']],
     set: ['SAMPLE: Long coat', 'SAMPLE: Pleated skirt'],
@@ -37,7 +37,7 @@ window.PRODUCTS = {
   'graduation-set': {
     name: 'Graduation set',
     price: 214,
-    images: ['../pic/graduation c/graduation4.webp'],
+    images: ['../pic/graduation-c/graduation4.webp'],
     description: 'SAMPLE TEXT: a refined set made for graduation day.',
     details: [['Material', 'SAMPLE: satin'], ['Fit', 'SAMPLE: tailored'], ['Care', 'SAMPLE: dry clean only']],
     set: ['SAMPLE: Gown', 'SAMPLE: Sash'],
@@ -53,7 +53,7 @@ window.PRODUCTS = {
   'red-coat-40d': {
     name: 'Red coat 40D',
     price: 304,
-    images: ['../pic/40s c/red.webp'],
+    images: ['../pic/40s-c/red.webp'],
     description: 'SAMPLE TEXT: a red coat inspired by 1940s tailoring.',
     details: [['Material', 'SAMPLE: heavy wool'], ['Fit', 'SAMPLE: structured'], ['Care', 'SAMPLE: dry clean only']],
     set: ['SAMPLE: Red coat', 'SAMPLE: Belt'],
@@ -85,7 +85,7 @@ window.PRODUCTS = {
   'monaco-green': {
     name: 'Monaco the green',
     price: 520,
-    images: ['../pic/coat and sh/coat and glass.webp'],
+    images: ['../pic/coat-and-sh/coat-and-glass.webp'],
     description: 'SAMPLE TEXT: replace with your own description.',
     details: [['Material', 'SAMPLE'], ['Fit', 'SAMPLE'], ['Care', 'SAMPLE']],
     set: ['SAMPLE: piece one', 'SAMPLE: piece two'],
@@ -101,7 +101,7 @@ window.PRODUCTS = {
   'thirt-wron': {
     name: 'Thirt the wron',
     price: 760,
-    images: ['../pic/shirt and skirt/cout-skird-2.webp'],
+    images: ['../pic/shirt-and-skirt/cout-skird-2.webp'],
     description: 'SAMPLE TEXT: replace with your own description.',
     details: [['Material', 'SAMPLE'], ['Fit', 'SAMPLE'], ['Care', 'SAMPLE']],
     set: ['SAMPLE: piece one', 'SAMPLE: piece two'],
@@ -117,7 +117,7 @@ window.PRODUCTS = {
   'turquoise-authenticity': {
     name: 'Turquoise authenticity',
     price: 680,
-    images: ['../pic/firoze c/blue-maleca.webp'],
+    images: ['../pic/firoze-c/blue-maleca.webp'],
     description: 'SAMPLE TEXT: replace with your own description.',
     details: [['Material', 'SAMPLE'], ['Fit', 'SAMPLE'], ['Care', 'SAMPLE']],
     set: ['SAMPLE: piece one', 'SAMPLE: piece two'],
@@ -149,10 +149,10 @@ window.PRODUCTS = {
     name: 'Princess Diana collection',
     price: 1200,
     images: [
-      '../pic/diana c/prencess diana.webp',   // عکس 1
-      '../pic/diana c/prencess diana2.webp',  // عکس 2
-      '../pic/diana c/prencess diana3.webp',  // عکس 3
-      '../pic/diana c/diana4.webp',            // عکس 4
+      '../pic/diana-c/prencess-diana.webp',   // عکس 1
+      '../pic/diana-c/prencess-diana2.webp',  // عکس 2
+      '../pic/diana-c/prencess-diana3.webp',  // عکس 3
+      '../pic/diana-c/diana4.webp',            // عکس 4
     ],
     description: 'SAMPLE TEXT: A collection of originality and ambition.',
     details: [['Material', 'SAMPLE'], ['Fit', 'SAMPLE'], ['Care', 'SAMPLE']],
@@ -170,10 +170,10 @@ window.PRODUCTS = {
     name: 'Turquoise authenticity collection',
     price: 1100,
     images: [
-      '../pic/firoze c/blue-maleca.webp',  // عکس 1
-      '../pic/firoze c/blue2.webp',        // عکس 2
-      '../pic/firoze c/blue3.webp',        // عکس 3
-      '../pic/firoze c/blue5.webp',        // عکس 4
+      '../pic/firoze-c/blue-maleca.webp',  // عکس 1
+      '../pic/firoze-c/blue2.webp',        // عکس 2
+      '../pic/firoze-c/blue3.webp',        // عکس 3
+      '../pic/firoze-c/blue5.webp',        // عکس 4
     ],
     description: 'SAMPLE TEXT: A collection of colors and Iran.',
     details: [['Material', 'SAMPLE'], ['Fit', 'SAMPLE'], ['Care', 'SAMPLE']],
@@ -191,10 +191,10 @@ window.PRODUCTS = {
     name: 'Out fit collection',
     price: 950,
     images: [
-      '../pic/out-fit c/out-fit1.webp',  // عکس 1
-      '../pic/out-fit c/outfit2.webp',   // عکس 2
-      '../pic/out-fit c/outfit3.webp',   // عکس 3
-      '../pic/out-fit c/outfit4.webp',   // عکس 4
+      '../pic/out-fit-c/out-fit1.webp',  // عکس 1
+      '../pic/out-fit-c/outfit2.webp',   // عکس 2
+      '../pic/out-fit-c/outfit3.webp',   // عکس 3
+      '../pic/out-fit-c/outfit4.webp',   // عکس 4
     ],
     description: 'SAMPLE TEXT: A collection of creativity and beauty.',
     details: [['Material', 'SAMPLE'], ['Fit', 'SAMPLE'], ['Care', 'SAMPLE']],
@@ -212,10 +212,10 @@ window.PRODUCTS = {
     name: 'Graduation collection',
     price: 800,
     images: [
-      '../pic/graduation c/graduation.jpg',    // عکس 1
-      '../pic/graduation c/graduation4.webp',  // عکس 2
-      '../pic/graduation c/graduation2.webp',  // عکس 3
-      '../pic/graduation c/graduation5.webp',  // عکس 4
+      '../pic/graduation-c/graduation.jpg',    // عکس 1
+      '../pic/graduation-c/graduation4.webp',  // عکس 2
+      '../pic/graduation-c/graduation2.webp',  // عکس 3
+      '../pic/graduation-c/graduation5.webp',  // عکس 4
     ],
     description: 'SAMPLE TEXT: A collection of the most important days.',
     details: [['Material', 'SAMPLE'], ['Fit', 'SAMPLE'], ['Care', 'SAMPLE']],
@@ -231,7 +231,7 @@ window.PRODUCTS = {
   'graduation-set': {
     name: 'Graduation Gown Set',
     price: 350,
-    images: ['../pic/graduation c/graduation.jpg'],
+    images: ['../pic/graduation-c/graduation.jpg'],
     description: 'A white graduation gown with navy satin sleeve bands and an embroidered navy stole, worn with a matching navy cap and satin dress.',
     details: [['Material', 'SAMPLE: satin and polyester'], ['Fit', 'Relaxed'], ['Care', 'SAMPLE: dry clean only']],
     set: ['White gown', 'Navy satin stole', 'Navy cap', 'Navy satin dress'],
@@ -246,7 +246,7 @@ window.PRODUCTS = {
   'coat-trousers': {
     name: 'Green Coat & Trousers',
     price: 460,
-    images: ['../pic/coat and sh/cot and green.jpg'],
+    images: ['../pic/coat-and-sh/cot-and-green.jpg'],
     description: 'A dark green double-breasted blazer with gold buttons and matching trousers. A sharp, elegant set, styled with a felt hat and black heels.',
     details: [['Material', 'SAMPLE: wool blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: dry clean only']],
     set: ['Green blazer', 'Green top', 'Green trousers', 'Felt hat'],
@@ -261,7 +261,7 @@ window.PRODUCTS = {
   'coat-skirt': {
     name: 'Navy Shirt & Skirt',
     price: 380,
-    images: ['../pic/girl c/coat and skirt.jpg'],
+    images: ['../pic/girl-c/coat-and-skirt.jpg'],
     description: 'A navy shirt with puffed shoulders and a belted waist, paired with a long patterned A-line skirt. A classic, feminine look.',
     details: [['Material', 'SAMPLE: crepe and cotton blend'], ['Fit', 'Regular'], ['Care', 'SAMPLE: machine wash gentle']],
     set: ['Navy shirt', 'Patterned A-line skirt', 'Belt', 'Navy beret'],
@@ -276,7 +276,7 @@ window.PRODUCTS = {
   'green-dress': {
     name: 'Green Floral Corset Dress',
     price: 420,
-    images: ['../pic/dress/maleca-ingreen dress.webp'],
+    images: ['../pic/dress/maleca-ingreen-dress.webp'],
     description: 'A long green dress with a full skirt, puffed sleeves and a floral corset bodice. A romantic, vintage-inspired look.',
     details: [['Material', 'SAMPLE: cotton blend'], ['Fit', 'Fitted bodice, full skirt'], ['Care', 'SAMPLE: hand wash cold']],
     set: ['Green dress', 'Floral corset', 'Felt hat', 'Pearl necklace'],
